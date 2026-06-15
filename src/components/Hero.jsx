@@ -1,15 +1,15 @@
 import './styles/Hero.css';
 import profileImg from '../assets/profile.png';
 import { useTranslation } from 'react-i18next';
-import { FaLinkedinIn, FaGithub, FaEnvelope, FaTiktok } from 'react-icons/fa';
-import { SiMalt } from 'react-icons/si';
-
+import { FaLinkedinIn, FaGithub, FaEnvelope, FaTiktok ,FaScribd } from 'react-icons/fa';
+import { SiAcademia } from 'react-icons/si';
 const socials = [
   { href: 'https://www.linkedin.com/in/asma-maaoui-83556a257/', icon: <FaLinkedinIn />, title: 'LinkedIn', color: '#0A66C2' },
   { href: 'https://github.com/asmamaaoui', icon: <FaGithub />, title: 'GitHub', color: '#333' },
   { href: 'https://mail.google.com/mail/?view=cm&fs=1&to=asmamaaoui520@gmail.com', icon: <FaEnvelope />, title: 'Email', color: '#EA4335' },
   { href: 'https://www.tiktok.com/@ma_code_by_asma', icon: <FaTiktok />, title: 'TikTok', color: '#010101' },
-  { href: 'https://www.malt.fr/profile/asmamaaoui', icon: <SiMalt />, title: 'Malt', color: '#FC3939' },
+  { href: 'https://fr.scribd.com/uploads?_gl=1*16p49xw*_up*MQ..*_ga*MTE5NDcyMzMxNS4xNzgxNTM1MjY4*_ga_Z4ZC50DED6*czE3ODE1MzUyNjYkbzEkZzEkdDE3ODE1MzU3NzMkajYwJGwwJGgw*_ga_8KZ8BV0P5W*czE3ODE1MzUyNjYkbzEkZzEkdDE3ODE1MzU3NzMkajYwJGwwJGgw', icon: <FaScribd />, title: 'TikTok', color: '#11cd63' },
+  { href: 'https://flashk.academia.edu/asmamaaoui', icon: <SiAcademia />, title: 'TikTok', color: '#010101' },
 ];
 
 export default function Hero() {

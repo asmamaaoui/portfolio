@@ -2,18 +2,12 @@ import './styles/Skills.css';
 import { useTranslation } from 'react-i18next';
 
 const skillCategories = [
-  { key: 'langages',   icon: '{ }', skills: ['JavaScript', 'Python', 'Java', 'C', 'SQL', 'PL/SQL'] },
-  { key: 'frameworks', icon: '⚙',   skills: ['React', 'React Native', 'Expo', 'Supabase', 'Git', 'Microsoft Office'] },
-  { key: 'domaines',   icon: '◈',   skills: ['Intelligence Artificielle', 'Algorithmique', 'Réseaux', 'Bases de données', 'Clean Architecture'] },
+  { key: 'langages',   icon: '{ }', skills: ['JavaScript', 'Python', 'Java', 'C', 'SQL','NoSQL', 'PL/SQL'] },
+  { key: 'frameworks', icon: '⚙',   skills: ['React', 'React Native', 'Expo', 'Supabase','Firebase', 'Git', 'Microsoft Office'] },
+  { key: 'domaines',   icon: '◈',   skills: ['Intelligence Artificielle', 'Algorithmique', 'Réseaux', 'Bases de données', 'Clean Architecture', 'NLP','Machine Learning','Computer Vision' , 'Explainable AI'] },
   { key: 'pedagogie',  icon: '▶',   skills: ['Bureautique', 'Programmation', 'Algorithmique', 'Réseaux', 'IA', 'Enfants & Lycéens'] },
 ];
 
-const languageLevels = [
-  { key: 'lang_ar', pct: 100 },
-  { key: 'lang_fr', pct: 85 },
-  { key: 'lang_en', pct: 80 },
-  { key: 'lang_ru', pct: 20 },
-];
 
 export default function Skills() {
   const { t } = useTranslation();

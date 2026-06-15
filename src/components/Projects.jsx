@@ -1,25 +1,52 @@
 import './styles/Projects.css';
 import { useTranslation } from 'react-i18next';
 import rapportSmah from '../assets/rapport_smah.pdf';
-import { FaMobileAlt, FaGlobe, FaFlask, FaBrain } from 'react-icons/fa';
+import rapportDistraction from '../assets/digital_distraction_study.pdf';
+import rapportPfeAsma from '../assets/rapportPfeAsma.pdf';
+import { FaMobileAlt, FaGlobe, FaFlask, FaBrain , FaGraduationCap } from 'react-icons/fa';
 import { FaGithub, FaFilePdf, FaExternalLinkAlt } from 'react-icons/fa';
 
 const projects = [
+  
+{
+  id: 1, // Unique ID pour votre projet PFE
+  titleKey: 'University Accessibility & AI Assistant',
+  subtitleKey: 'projects.pfe_subtitle',
+  descKey: 'projects.pfe_desc',
+  tags: ['React Native', 'Python', 'YOLOv8', 'SBERT', 'Vosk', 'FAISS', 'Supabase'],
+  color: '#2563EB', // Un bleu institutionnel/technologique
+  Icon: FaGraduationCap, // Icône universitaire appropriée (ou FaRobot / FaMobileAlt)
+  highlightKeys: [
+    'projects.pfe_h1',
+    'projects.pfe_h2',
+    'projects.pfe_h3',
+    'projects.pfe_h4',
+  ],
+  live: '', // Laissez vide ou ajoutez le lien de votre démo
+  pdf: rapportPfeAsma, // Votre variable de fichier importée pour le rapport
+  typeKey: 'projects.type_pfe',
+},
+{
+  id: 2,
+  titleKey: 'CV ATS',
+  subtitleKey: 'projects.cvats_subtitle',
+  descKey: 'projects.cvats_desc',
+  tags: ['React', 'CSS3', 'Firebase', 'Firestore', 'html2pdf.js', 'GitHub Pages'],
+  color: '#495c84',
+  Icon: FaGlobe,
+  highlightKeys: [
+    'projects.cvats_h1',
+    'projects.cvats_h2',
+    'projects.cvats_h3',
+    'projects.cvats_h4',
+  ],
+  github: 'https://github.com/asmamaaoui/cv-ats',
+  live: 'https://asmamaaoui.github.io/cv-ats',
+  typeKey: 'projects.type_web',
+},
+  
   {
-    id: 1,
-    titleKey: 'SMAH',
-    subtitleKey: 'projects.smah_subtitle',
-    descKey: 'projects.smah_desc',
-    tags: ['Python', 'Multi-Agent System', 'IA Explicable', 'Neuro-Symbolique', 'ML', 'HTML'],
-    color: '#7C3AED',
-    Icon: FaBrain,
-    highlightKeys: ['projects.smah_h1','projects.smah_h2','projects.smah_h3','projects.smah_h4'],
-    github: 'https://github.com/asmamaaoui/smah-study-planner',
-    pdf: rapportSmah,
-    typeKey: 'projects.type_research',
-  },
-  {
-    id: 2,
+    id: 3,
     titleKey: 'Hydra',
     subtitleKey: 'projects.hydra_subtitle',
     descKey: 'projects.hydra_desc',
@@ -31,7 +58,7 @@ const projects = [
     typeKey: 'projects.type_mobile',
   },
   {
-    id: 3,
+    id: 4,
     titleKey: 'Nebzo',
     subtitleKey: 'projects.nebzo_subtitle',
     descKey: 'projects.nebzo_desc',
@@ -44,7 +71,7 @@ const projects = [
     typeKey: 'projects.type_fullstack',
   },
   {
-    id: 4,
+    id: 5,
     titleKey: 'Portfolio',
     subtitleKey: 'projects.portfolio_subtitle',
     descKey: 'projects.portfolio_desc',
@@ -56,6 +83,38 @@ const projects = [
     live: 'https://asmamaaoui.github.io/portfolio',
     typeKey: 'projects.type_web',
   },
+  {
+    id: 6,
+    titleKey: 'SMAH',
+    subtitleKey: 'projects.smah_subtitle',
+    descKey: 'projects.smah_desc',
+    tags: ['Python', 'Multi-Agent System', 'IA Explicable', 'Neuro-Symbolique', 'ML', 'HTML'],
+    color: '#7C3AED',
+    Icon: FaBrain,
+    highlightKeys: ['projects.smah_h1','projects.smah_h2','projects.smah_h3','projects.smah_h4'],
+    github: 'https://github.com/asmamaaoui/smah-study-planner',
+    pdf: rapportSmah,
+    typeKey: 'projects.type_research',
+  },
+  {
+  id: 7,
+  titleKey: 'Digital Distraction Study',
+  subtitleKey: 'projects.distraction_subtitle',
+  descKey: 'projects.distraction_desc',
+  tags: ['Mixed Methods', 'Survey', 'Tunisia', 'Smartphones', 'Academic Stress'],
+  color: '#059669',
+  Icon: FaFlask,
+  highlightKeys: [
+    'projects.distraction_h1',
+    'projects.distraction_h2',
+    'projects.distraction_h3',
+    'projects.distraction_h4',
+  ],
+  live: 'https://www.academia.edu/168692195/Digital_Distraction_Academic_Stress_and_Student_Perception_of_the_Educational_System_in_Tunisia_A_Mixed_Methods_Study',
+  pdf: rapportDistraction,
+  typeKey: 'projects.type_article',
+},
+
 ];
 
 export default function Projects() {
@@ -102,9 +161,11 @@ export default function Projects() {
                 </div>
 
                 <div className="project-links">
+                  {proj.github &&(
                   <a href={proj.github} target="_blank" rel="noreferrer" className="proj-btn btn-github">
                     <FaGithub size={16} /> {t('projects.btn_github')}
                   </a>
+                  )}
                   {proj.live && (
                     <a href={proj.live} target="_blank" rel="noreferrer"
                       className="proj-btn btn-live" style={{ background: proj.color, borderColor: proj.color }}>

@@ -2,20 +2,20 @@
   "nav": { "home": "Accueil", "about": "À propos", "skills": "Compétences", "projects": "Projets", "experience": "Expérience", "contact": "Contact" },
   "hero": {
     "greeting": "Bonjour, je suis",
-    "title": "Développeuse Logiciel & Formatrice en Informatique",
-    "description": "Étudiante en Master Recherche — Systèmes d'Information Intelligents. Passionnée par le développement mobile, le web et l'Intelligence Artificielle.",
+    "title": "Software Developer | AI , Intelligent Information Systems Research Student | React Native - Python Developer & Formatrice en Informatique",
+    "description": "Je conçois des applications web et mobiles intelligentes, en combinant ingénierie logicielle, intelligence artificielle et expérience utilisateur.",
     "btn_projects": "Voir mes projets", "btn_contact": "Me contacter"
   },
   "about": {
     "title": "À propos", "subtitle": "Qui suis-je ?",
     "heading": "Développeuse passionnée & Formatrice en informatique",
-    "p1": "Étudiante en Master 1 Recherche en Systèmes d'Information Intelligents à l'ISIGK, titulaire d'une Licence en Génie Logiciel (2025). Je combine expertise technique et pédagogie pour créer des solutions innovantes.",
-    "p2": "Expérimentée en développement mobile (React Native) et web (React), avec une spécialisation en backends Supabase et architectures propres. Formatrice en informatique pour enfants et lycéens.",
-    "p3": "Motivée, adaptable, capable de travailler sous pression au sein d'équipes dynamiques.",
+    "p1": "Développeuse spécialisée en applications web et mobiles, passionnée par l'intelligence artificielle, les systèmes intelligents et les technologies innovantes. Diplômée en Génie Logiciel et actuellement engagée dans un parcours de recherche en Systèmes d'Information Intelligents, je conçois et développe des solutions numériques modernes qui allient performance, accessibilité et expérience utilisateur.",
+    "p2": "À travers mes projets académiques, personnels et professionnels, j'ai acquis une expérience pratique en développement avec React, React Native, Python, Supabase et SQL, ainsi qu'en conception de systèmes intégrant des technologies d'IA, de vision par ordinateur et de traitement du langage naturel.",
+    "p3": "En parallèle de mon activité de développement, j'aime partager mes connaissances et rendre les technologies accessibles à travers la formation et la création de contenu éducatif. Curieuse, autonome et orientée résolution de problèmes, je recherche des opportunités où je peux contribuer à des projets innovants tout en continuant à évoluer dans un environnement international et stimulant.",
     "location_label": "Localisation", "location_value": "Grombalia, Nabeul, Tunisie",
     "email_label": "Email", "formation_label": "Formation",
     "formation_value": "ISIGK — Master Recherche (en cours)",
-    "dispo_label": "Disponibilité", "dispo_value": "Disponible pour stage / projet",
+    "dispo_label": "Disponibilité", "dispo_value": "Disponible pour des missions en freelance, à temps plein ou en collaboration.",
     "cv": "Télécharger mon CV",
     "stats": { "projects": "Projets majeurs", "experience": "Années d'expérience", "languages": "Langues parlées", "certifications": "Certifications" }
   },
@@ -46,7 +46,28 @@
     "portfolio_subtitle": "Portfolio Personnel — React",
     "portfolio_desc": "Portfolio personnel développé avec React, conçu et codé entièrement from scratch. Design moderne, responsive, déployé sur GitHub Pages.",
     "portfolio_h1": "Design 100% custom from scratch", "portfolio_h2": "Responsive mobile & desktop",
-    "portfolio_h3": "Google Analytics intégré", "portfolio_h4": "Déployé sur GitHub Pages"
+    "portfolio_h3": "Google Analytics intégré", "portfolio_h4": "Déployé sur GitHub Pages",
+    "cvats_subtitle": "Générateur de CV ATS-Friendly gratuit",
+    "cvats_desc": "Application web permettant de créer un CV professionnel optimisé pour les systèmes ATS en moins de 3 minutes, avec aperçu en temps réel et export PDF.",
+    "cvats_h1": "Aperçu CV en temps réel",
+    "cvats_h2": "Export PDF optimisé",
+    "cvats_h3": "Authentification Firebase",
+    "cvats_h4": "Sauvegarde automatique Firestore",
+    "distraction_subtitle": "Distraction Numérique & Stress Académique en Tunisie",
+"distraction_desc": "Étude de recherche mixte explorant la relation entre l'usage du smartphone, la distraction numérique et le stress académique chez les étudiants universitaires tunisiens. Publié sur Academia.edu et Zenodo.",
+"distraction_h1": "Méthodes mixtes : enquête + entretiens",
+"distraction_h2": "Taux élevés d'addiction aux smartphones",
+"distraction_h3": "Corrélation : temps d'écran → stress académique",
+"distraction_h4": "Recherche publiée avec DOI",
+"type_article": "Article de Recherche",
+"pfe_subtitle": "Application Mobile Universitaire & Assistant IA Intégré",
+"pfe_desc": "Conception et réalisation d'une application mobile cross-platform visant à améliorer l'expérience étudiante et l'accessibilité sur le campus de l'ISIG Kairouan. Le système intègre des services administratifs connectés et trois modules avancés d'Intelligence Artificielle pour l'assistance aux personnes en situation de handicap et l'orientation des étudiants.",
+"pfe_h1": "Détection d'objets en temps réel : Modèle YOLOv8 (Ultralytics) associé à OpenCV sous Python pour assister les personnes malvoyantes sur le campus.",
+"pfe_h2": "Reconnaissance vocale : Intégration du modèle Vosk permettant de transcrire la voix en texte pour l'accessibilité des personnes malentendantes.",
+"pfe_h3": "Chatbot Universitaire : Modèle de traitement de langage naturel SBERT combiné à l'indexation vectorielle FAISS pour la recherche instantanée de ressources et d'informations.",
+"pfe_h4": "Architecture Moderne : Application mobile développée avec React Native (Expo) adossée à une infrastructure Backend-as-a-Service avec Supabase (PostgreSQL RLS) et Stream Chat.",
+"type_pfe": "Projet de Fin d'Études (Licence)"
+    
   },
   "experience": {
     "title": "Mon Parcours", "subtitle": "Expériences, formation et certifications",
@@ -79,5 +100,5 @@
     "btn_send": "Envoyer le message", "btn_sent": "Message envoyé avec succès !",
     "location_label": "Localisation"
   },
-  "footer": { "copy": "Développeuse Logiciel & Formatrice" }
+  "footer": { "copy": "Software & AI Developer" }
 }

@@ -5,7 +5,7 @@ export default function About() {
   const { t } = useTranslation();
 
   const stats = [
-    { number: '4',  label: t('about.stats.projects') },
+    { number: '7',  label: t('about.stats.projects') },
     { number: '2+', label: t('about.stats.experience') },
     { number: '4',  label: t('about.stats.languages') },
     { number: '5+', label: t('about.stats.certifications') },

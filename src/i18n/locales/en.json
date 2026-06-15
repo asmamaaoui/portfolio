@@ -2,20 +2,20 @@
   "nav": { "home": "Home", "about": "About", "skills": "Skills", "projects": "Projects", "experience": "Experience", "contact": "Contact" },
   "hero": {
     "greeting": "Hello, I am",
-    "title": "Software Developer & IT Trainer",
-    "description": "Master's Research student — Intelligent Information Systems. Passionate about mobile development, web and Artificial Intelligence.",
+    "title": "Software Developer | AI , Intelligent Information Systems Research Student | React Native - Python Developer & Formatrice en Informatique",
+    "description": "I build intelligent web and mobile applications that combine software engineering, artificial intelligence and user-centered design.",
     "btn_projects": "View my projects", "btn_contact": "Contact me"
   },
   "about": {
     "title": "About me", "subtitle": "Who am I?",
     "heading": "Passionate Developer & IT Trainer",
-    "p1": "Master 1 Research student in Intelligent Information Systems at ISIGK, holder of a Software Engineering degree (2025). I combine technical expertise and pedagogy to create innovative solutions.",
-    "p2": "Experienced in mobile development (React Native) and web (React), with a specialization in Supabase backends and clean architectures. IT trainer for children and high school students.",
-    "p3": "Motivated, adaptable, able to work under pressure within dynamic teams.",
-    "location_label": "Location", "location_value": "Grombalia, Nabeul, Tunisia",
+    "p1": "Web and mobile application developer, passionate about artificial intelligence, intelligent systems, and innovative technologies. Holding a degree in Software Engineering and currently engaged in a research path in Intelligent Information Systems, I design and develop modern digital solutions that combine performance, accessibility, and user experience.",
+"p2": "Through my academic, personal, and professional projects, I have gained hands-on development experience with React, React Native, Python, Supabase, and SQL, as well as in designing systems that integrate AI technologies, computer vision, and natural language processing.",
+"p3": "Alongside my development activities, I enjoy sharing my knowledge and making technology accessible through training and educational content creation. Curious, autonomous, and problem-solving oriented, I am seeking opportunities where I can contribute to innovative projects while continuing to grow in an international and stimulating environment.",
+"location_value": "Grombalia, Nabeul, Tunisia",
     "email_label": "Email", "formation_label": "Education",
     "formation_value": "ISIGK — Master's Research (ongoing)",
-    "dispo_label": "Availability", "dispo_value": "Available for internship / project",
+    "dispo_label": "Availability", "dispo_value": "Available for Freelance, Full-time or Collaboration",
     "cv": "Download my CV",
     "stats": { "projects": "Major projects", "experience": "Years of experience", "languages": "Languages spoken", "certifications": "Certifications" }
   },
@@ -46,8 +46,29 @@
     "portfolio_subtitle": "Personal Portfolio — React",
     "portfolio_desc": "Personal portfolio built with React, designed and coded from scratch. Modern design, responsive, deployed on GitHub Pages.",
     "portfolio_h1": "100% custom design from scratch", "portfolio_h2": "Responsive mobile & desktop",
-    "portfolio_h3": "Google Analytics integrated", "portfolio_h4": "Deployed on GitHub Pages"
+    "portfolio_h3": "Google Analytics integrated", "portfolio_h4": "Deployed on GitHub Pages",
+    "cvats_subtitle": "Free ATS-Friendly CV Generator",
+    "cvats_desc": "Web application to create a professional ATS-optimized CV in under 3 minutes, with live preview and PDF export.",
+    "cvats_h1": "Real-time CV preview",
+    "cvats_h2": "Optimized PDF export",
+    "cvats_h3": "Firebase Authentication",
+    "cvats_h4": "Automatic Firestore save",
+    "distraction_subtitle": "Digital Distraction & Academic Stress in Tunisia",
+"distraction_desc": "Mixed-methods research study exploring the relationship between smartphone usage, digital distraction, and academic stress among Tunisian university students. Published on Academia.edu and Zenodo.",
+"distraction_h1": "Mixed-methods: survey + interviews",
+"distraction_h2": "High smartphone addiction rates found",
+"distraction_h3": "Correlation: screen time → academic stress",
+"distraction_h4": "Published research with DOI",
+"type_article": "Research Article",
+"pfe_subtitle": "University Mobile Application & Integrated AI Assistant",
+"pfe_desc": "Design and development of a cross-platform mobile application aimed at enhancing the student experience and accessibility on the ISIG Kairouan campus. The system integrates connected administrative services and three advanced Artificial Intelligence modules to assist individuals with disabilities and guide students.",
+"pfe_h1": "Real-time object detection: YOLOv8 model (Ultralytics) combined with OpenCV under Python to assist visually impaired individuals on campus.",
+"pfe_h2": "Speech recognition: Integration of the Vosk model allowing voice-to-text transcription for the accessibility of hearing-impaired individuals.",
+"pfe_h3": "University Chatbot: SBERT (Sentence-BERT) natural language processing model combined with FAISS vector indexing for instant resource and information retrieval.",
+"pfe_h4": "Modern Architecture: Mobile application developed with React Native (Expo) backed by a Backend-as-a-Service infrastructure with Supabase (PostgreSQL RLS) and Stream Chat.",
+"type_pfe": "Graduation Project (Bachelor's Degree)"
   },
+  
   "experience": {
     "title": "My Journey", "subtitle": "Experiences, education and certifications",
     "work_title": "Experience", "edu_title": "Education", "certif_title": "Certifications",
@@ -79,5 +100,5 @@
     "btn_send": "Send message", "btn_sent": "Message sent successfully!",
     "location_label": "Location"
   },
-  "footer": { "copy": "Software Developer & IT Trainer" }
+  "footer": { "copy": "Software & AI Developer" }
 }

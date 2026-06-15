@@ -2,7 +2,6 @@ import { useState } from 'react';
 import './styles/Contact.css';
 import { useTranslation } from 'react-i18next';
 import { FaEnvelope, FaGithub, FaMapMarkerAlt, FaLinkedinIn } from 'react-icons/fa';
-import { SiMalt } from 'react-icons/si';
 import emailjs from '@emailjs/browser';
 
 export default function Contact() {
@@ -51,15 +50,6 @@ export default function Contact() {
               <div>
                 <p className="contact-label">GitHub</p>
                 <a href="https://github.com/asmamaaoui" target="_blank" rel="noreferrer" className="contact-value">
-                  asmamaaoui
-                </a>
-              </div>
-            </div>
-            <div className="contact-card">
-              <div className="contact-icon" style={{ background: '#FC393920', color: '#FC3939' }}><SiMalt /></div>
-              <div>
-                <p className="contact-label">Malt</p>
-                <a href="https://www.malt.fr/profile/asmamaaoui" target="_blank" rel="noreferrer" className="contact-value">
                   asmamaaoui
                 </a>
               </div>

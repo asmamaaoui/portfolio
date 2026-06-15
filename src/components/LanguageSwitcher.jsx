@@ -3,9 +3,8 @@ import './styles/LanguageSwitcher.css';
 
 const languages = [
   { code: 'fr', label: '🇫🇷 Français' },
-  { code: 'en', label: '🇬🇧 English' },
+  { code: 'en', label: 'EN English' },
   { code: 'ar', label: '🇹🇳 العربية' },
-  { code: 'ru', label: '🇷🇺 Русский' },
 ];
 
 export default function LanguageSwitcher() {
